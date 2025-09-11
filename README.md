@@ -6,3 +6,4 @@ In this project, I have used HTML, Javascript, and Flask - where HTML is the fro
 
 To make the orbital view, I used Three.JS. Three.JS is simply a 3D graphics rendering javascript library. It is a more advanced version of WebGL, the browser’s general 3D rendering API. Three.JS is more beginner-friendly and powerful, due to it being cross-browser, versatile, and GPU-using.
 
+This was a submission to the Youngwonks Hackathon on August 16-17, 2025. As a result of being placed as a finalist in this Hackathon, I, along with others was selected to represent Youngwonks for NASA ADC challenge 2026 in the middle school category. Yay !
