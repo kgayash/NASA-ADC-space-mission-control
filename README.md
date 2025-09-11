@@ -1,2 +1,8 @@
 # NASA-ADC-space-mission-control
-Flask Project that uses HTML, Javascript, and Three.js to simulate mission control for a space rocketry flight by displaying data using graphs and timelines and a 3D orbital model
+
+I have created a Flask Project that uses HTML, Javascript, and Three.js to simulate mission control for a space rocketry flight by displaying data using graphs and timelines and a 3D orbital model. This includes specs such as speed, altitude, fuel, and temperature. For the purpose of this project, I am currently simulating the data using random numbers for now. It displays the numerical values of data, along with a timeline graph that represents how the values vary over time. It also incorporates an orbital view of major planets in the inner solar system, including Earth, Mars, and the Sun. The textures for Earth, Mars, the Sun, and the galaxy were downloaded from the NASA website. 
+ 
+In this project, I have used HTML, Javascript, and Flask - where HTML is the front end, Flask is the back end, and we use js to send data between the two.
+
+To make the orbital view, I used Three.JS. Three.JS is simply a 3D graphics rendering javascript library. It is a more advanced version of WebGL, the browser’s general 3D rendering API. Three.JS is more beginner-friendly and powerful, due to it being cross-browser, versatile, and GPU-using.
+
