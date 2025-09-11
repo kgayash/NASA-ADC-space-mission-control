@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🚀 NASA Mission Control</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Three.js -->
+    <script src="https://cdn.jsdelivr.net/npm/three@0.156.1/build/three.min.js"></script>
+</head>
+<body>
+    <h1>🚀 NASA Mission Control</h1>
+
+    <!-- Telemetry Dashboard(numerical data values) -->
+    <div class="card" id="dashboard">
+        <h2>Telemetry Data</h2>
+        <div id="metrics">
+            <p><b>Speed:</b> <span id="speed">--</span> km/s</p>
+            <p><b>Altitude:</b> <span id="altitude">--</span> km</p>
+            <p><b>Fuel:</b> <span id="fuel">--</span> %</p>
+            <p><b>Temperature:</b> <span id="temperature">--</span> °C</p>
+        </div>
+    </div>
+
+    <!-- Displaying all 4 charts -->
+
+    <div class="charts-grid">
+        <canvas id="speed_chart" width="200" height="50"></canvas>
+        <canvas id="altitude_chart" width="200" height="50"></canvas>
+        <canvas id="fuel_chart" width="200" height="50"></canvas>
+        <canvas id="temperature_chart" width="200" height="50"></canvas>
+    </div>
+
+    <!-- Orbital Visualization -->
+
+    <div class="card" id="orbitCard">
+        <h2>Orbital View</h2>
+        <div id="orbitContainer"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+    <script src="{{ url_for('static', filename='orbit.js') }}"></script>
+</body>
+</html>

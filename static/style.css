@@ -1,0 +1,30 @@
+body {
+    background-color: #000;
+    color: #0f0;
+    font-family: monospace;
+    text-align: center;
+  }
+  #metrics {
+    margin: 20px;
+    font-size: 18px;
+  }
+
+  /* #orbitContainer{
+    width: 100%;
+    height: 400px;
+    margin: 0 auto;
+  } */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /* 2 columns */
+    grid-gap: 20px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
