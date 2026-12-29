@@ -31,4 +31,6 @@ One of the most important sections I worked on was to get the Orion spacecraft's
 
 <img width="1680" height="1050" alt="Screenshot 2026-12-28 at 7 44 19 PM" src="https://github.com/user-attachments/assets/4a8dccd9-96ce-4fb8-a458-91d65be50f0c" />
 
-That success led to the completion of our project! Throughout the entire journey, I truly learned a lot and enjoyed working as a team. I learned how to solve problems, collaborate, and manage. It was a memorable experience that I will always remember.
+Reflections:
+
+That success led to the completion of our project! Throughout the entire journey, I truly learned a lot and enjoyed working as a team. I learned how to solve problems, collaborate, and manage. The Feedback from the NASA ADC team highlighted my contributions, and specifically appreciated the 3D models and the 3D model viewer page, which were parts of the project that I worked on with a lot of effort. To conclude, the entire project was truly a memorable experience that I will always remember.
