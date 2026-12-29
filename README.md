@@ -14,3 +14,8 @@ Here is our MS team's official video submission to NASA ADC 2025: [![Demo video]
 Here is the official code for our team: https://github.com/TeamBouncyPancakes/NASA-ADC-2025
 
 My journey through this project started with me putting together a tutorial for how to program in ursina, which was our 3D engine choice for the entire project. The engine had very little public documentation, and so I decided to put together my custom version of it. [You can read the Ursina tutorial here](Krrish%20Gayash%20-%20Ursina%20Tutorial%20-%20NASA%20ADC%202024%20Artemis%20II%20Bouncy%20Pancakes%20-%2010032024.pdf)
+
+My role in the team was being the 3D model designer, making all visual aspects of the craft, craft orientation(yaw, pitch, and roll), craft control, and motion. Here is one picture of a milestone I achieved, when all models modified in Blender were looking perfect for the first time. I added textures, such as flags, logos, and colors in Blender before importing them back into Ursina.
+
+<img width="1680" height="1050" alt="nasa_3dmodels" src="https://github.com/user-attachments/assets/46baf0a8-8804-44c3-b2fb-bf36d077a608" />
+
