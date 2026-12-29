@@ -13,4 +13,4 @@ Here is our MS team's official video submission to NASA ADC 2025: [![Demo video]
 
 Here is the official code for our team: https://github.com/TeamBouncyPancakes/NASA-ADC-2025
 
-My journey through this project started with me putting together a tutorial for how to program in ursina, which was our 3D engine choice for the entire project. The engine had very little public documentation, and so I decided to put together my custom version of it. [You can read the Ursina tutorial here](Krrish Gayash - Ursina Tutorial - NASA ADC 2024 Artemis II Bouncy Pancakes - 10032024.pdf)
+My journey through this project started with me putting together a tutorial for how to program in ursina, which was our 3D engine choice for the entire project. The engine had very little public documentation, and so I decided to put together my custom version of it. [You can read the Ursina tutorial here](Krrish Gayash%20-%20Ursina Tutorial%20-%20NASA%20ADC%202024%20Artemis%20II%20Bouncy%20Pancakes%20-%2010032024.pdf)
