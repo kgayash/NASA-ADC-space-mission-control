@@ -19,3 +19,8 @@ My role in the team was being the 3D model designer, making all visual aspects o
 
 <img width="1680" height="1050" alt="nasa_3dmodels" src="https://github.com/user-attachments/assets/46baf0a8-8804-44c3-b2fb-bf36d077a608" />
 
+Here is the orion capsule, service module, and ICPS(Interim Cryogenic Propulsion Stage, similar to one in hand book) - all 3 models in seperation ready.
+
+<img width="532" height="405" alt="moduleseperation" src="https://github.com/user-attachments/assets/b92f004b-64b3-49c0-9e66-41a45ac51f72" />
+
+
